@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StudyLoop · Focus timer</title><meta name="theme-color" content="#251e54"><meta name="description" content="A quiet place to focus on your coursework, plan tasks and track your study time.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="world"><div id="sky"></div><div id="stars"></div></div>
+<div class="app">
+<header>
+<div class="brand"><svg viewBox="0 0 50 35" width="46" height="36" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round"><path d="M21 13C11 1 3 12 4 19C5 28 14 30 21 22L29 13C39 1 47 12 46 19C45 28 36 30 29 22L20 12"/></svg>StudyLoop</div>
+<div class="row"><button class="glass" data-open="insights" aria-label="Insights"><i data-i="bars"></i><span class="wide">Insights</span></button><button class="glass" data-open="settings" aria-label="Settings"><i data-i="gear"></i></button><button class="glass" id="full" aria-label="Full screen"><i data-i="full"></i></button></div>
+</header>
+<main>
+<div class="modes glass" role="group" aria-label="Timer mode"><button data-mode="0">Focus</button><button data-mode="1">Short break</button><button data-mode="2">Long break</button></div>
+<button id="time" aria-label="Edit timer lengths" data-open="settings">25:00</button>
+<button id="pick" data-open="tasks"><i data-i="book"></i><span id="taskName">Select a task</span><i data-i="down"></i></button>
+<div class="controls row"><button id="start"></button><button class="glass" id="reset" aria-label="Reset timer"><i data-i="reset"></i></button></div>
+</main>
+<footer>
+<button class="glass" data-open="tasks"><i data-i="list"></i>Tasks<span id="fraction"></span></button>
+<div class="row">
+<button class="glass" data-open="sounds" aria-label="Sounds"><i data-i="sound"></i><span id="soundName">Sounds</span></button>
+<button class="glass" data-open="scene" aria-label="Scene"><i data-i="image"></i><span>Scene</span></button></div>
+</footer>
+</div>
+<dialog id="modal" aria-labelledby="heading"><div class="top"><h2 id="heading"></h2><button aria-label="Close" id="close"><i data-i="x"></i></button></div><div id="body"></div></dialog><div id="toast" role="status"></div>
+<script src="app.js"></script></body></html>
